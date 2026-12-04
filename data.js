@@ -1,6 +1,6 @@
 // Auto-generated GitHub snapshot. Regenerated daily by .github/workflows/refresh-snapshot.yml.
 // Do not edit by hand — changes will be overwritten. Private repos are excluded by design.
-window.SNAPSHOT_AT = "2026-12-03T20:53:52Z";
+window.SNAPSHOT_AT = "2026-12-04T10:31:59Z";
 window.REPOS =
 [{
   "name": "barroindustries.github.io",
@@ -10,7 +10,7 @@ window.REPOS =
   "lang": "HTML",
   "langColor": "#e34c26",
   "commits30d": 100,
-  "totalCommits": 1004,
+  "totalCommits": 1009,
   "openIssues": 1,
   "weekly": [
     10,
@@ -24,10 +24,10 @@ window.REPOS =
     1,
     130,
     11,
-    0
+    5
   ],
-  "lastMsg": "feat(sales): \"Sales won per person\" on Sales → Won / Projects (owner)",
+  "lastMsg": "feat(site): \"The Barro Kitchens Standard\" — nine written commitments on the homepage (owner)",
   "lastBy": "Neil Barro",
-  "lastAt": "2026-11-25T05:38:30Z"
+  "lastAt": "2026-12-04T10:04:59Z"
 }
 ];
