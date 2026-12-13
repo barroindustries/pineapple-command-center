@@ -1,6 +1,6 @@
 // Auto-generated GitHub snapshot. Regenerated daily by .github/workflows/refresh-snapshot.yml.
 // Do not edit by hand — changes will be overwritten. Private repos are excluded by design.
-window.SNAPSHOT_AT = "2026-12-12T10:53:27Z";
+window.SNAPSHOT_AT = "2026-12-13T08:59:23Z";
 window.REPOS =
 [{
   "name": "barroindustries.github.io",
@@ -13,7 +13,6 @@ window.REPOS =
   "totalCommits": 1025,
   "openIssues": 1,
   "weekly": [
-    28,
     16,
     0,
     1,
@@ -24,7 +23,8 @@ window.REPOS =
     130,
     12,
     5,
-    15
+    15,
+    0
   ],
   "lastMsg": "docs(status): review fixes + quote withdraw deployed (rules, functions, app v15.0.71)",
   "lastBy": "Neil Barro",
