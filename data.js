@@ -1,6 +1,6 @@
 // Auto-generated GitHub snapshot. Regenerated daily by .github/workflows/refresh-snapshot.yml.
 // Do not edit by hand — changes will be overwritten. Private repos are excluded by design.
-window.SNAPSHOT_AT = "2026-12-13T08:59:23Z";
+window.SNAPSHOT_AT = "2026-12-14T09:22:31Z";
 window.REPOS =
 [{
   "name": "barroindustries.github.io",
