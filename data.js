@@ -1,6 +1,6 @@
 // Auto-generated GitHub snapshot. Regenerated daily by .github/workflows/refresh-snapshot.yml.
 // Do not edit by hand — changes will be overwritten. Private repos are excluded by design.
-window.SNAPSHOT_AT = "2026-12-17T01:42:49Z";
+window.SNAPSHOT_AT = "2026-12-18T00:15:21Z";
 window.REPOS =
 [{
   "name": "barroindustries.github.io",
@@ -10,7 +10,7 @@ window.REPOS =
   "lang": "HTML",
   "langColor": "#e34c26",
   "commits30d": 100,
-  "totalCommits": 1026,
+  "totalCommits": 1032,
   "openIssues": 1,
   "weekly": [
     16,
@@ -24,10 +24,10 @@ window.REPOS =
     12,
     5,
     15,
-    1
+    7
   ],
-  "lastMsg": "chore: keepalive 2026-12",
-  "lastBy": "github-actions[bot]",
-  "lastAt": "2026-12-15T13:45:54Z"
+  "lastMsg": "feat(quote-pdf): remove the Photo column; every photo prints on its own page (owner)",
+  "lastBy": "Neil Barro",
+  "lastAt": "2026-12-17T17:18:37Z"
 }
 ];
