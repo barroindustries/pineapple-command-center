@@ -1,6 +1,6 @@
 // Auto-generated GitHub snapshot. Regenerated daily by .github/workflows/refresh-snapshot.yml.
 // Do not edit by hand — changes will be overwritten. Private repos are excluded by design.
-window.SNAPSHOT_AT = "2026-12-26T00:57:26Z";
+window.SNAPSHOT_AT = "2026-12-27T00:23:58Z";
 window.REPOS =
 [{
   "name": "barroindustries.github.io",
@@ -13,7 +13,6 @@ window.REPOS =
   "totalCommits": 1032,
   "openIssues": 1,
   "weekly": [
-    0,
     1,
     18,
     43,
@@ -24,6 +23,7 @@ window.REPOS =
     5,
     15,
     7,
+    0,
     0
   ],
   "lastMsg": "feat(quote-pdf): remove the Photo column; every photo prints on its own page (owner)",
