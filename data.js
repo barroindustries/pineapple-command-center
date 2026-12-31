@@ -1,6 +1,6 @@
 // Auto-generated GitHub snapshot. Regenerated daily by .github/workflows/refresh-snapshot.yml.
 // Do not edit by hand — changes will be overwritten. Private repos are excluded by design.
-window.SNAPSHOT_AT = "2026-12-30T01:46:55Z";
+window.SNAPSHOT_AT = "2026-12-31T01:31:01Z";
 window.REPOS =
 [{
   "name": "barroindustries.github.io",
@@ -9,8 +9,8 @@ window.REPOS =
   "private": false,
   "lang": "HTML",
   "langColor": "#e34c26",
-  "commits30d": 29,
-  "totalCommits": 1033,
+  "commits30d": 33,
+  "totalCommits": 1037,
   "openIssues": 1,
   "weekly": [
     1,
@@ -24,10 +24,10 @@ window.REPOS =
     15,
     7,
     0,
-    1
+    5
   ],
-  "lastMsg": "fix(quotes,release): keep accepted client pages as shared, random app-made passwords, gated publishing",
+  "lastMsg": "feat(shop): Ask us works like a chat while the assistant is off, one question at a time, and says it is automatic",
   "lastBy": "Claude",
-  "lastAt": "2026-12-28T21:24:07Z"
+  "lastAt": "2026-12-30T18:54:52Z"
 }
 ];
